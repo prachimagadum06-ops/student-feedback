@@ -12,23 +12,23 @@ pipeline {
     stage('Install Dependencies') {
       steps {
         echo 'Installing Node dependencies...'
-        sh 'npm install'
+        bat 'npm install'
       }
     }
 
     stage('Build Docker Image') {
       steps {
         echo 'Building Docker image...'
-        sh 'docker build -t student-feedback-website:latest .' 
+        bat 'docker build -t student-feedback-website:latest .' 
       }
     }
 
     stage('Deploy Container') {
       steps {
         echo 'Stopping old container if it exists...'
-        sh 'docker rm -f student-feedback-website || true'
+        bat 'docker rm -f student-feedback-website || true'
         echo 'Starting the new container...'
-        sh 'docker run -d -p 3000:3000 --name student-feedback-website student-feedback-website:latest'
+        bat 'docker run -d -p 3000:3000 --name student-feedback-website student-feedback-website:latest'
       }
     }
 
