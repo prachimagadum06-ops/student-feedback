@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Feedback</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Student Feedback Portal</p>
+          <h1>Share your thoughts and help us improve.</h1>
+          <p class="hero-copy">
+            Your feedback matters. Submit your experience and help shape a better learning environment.
+          </p>
+        </div>
+        <a class="secondary-link" href="/admin">View All Feedback</a>
+      </header>
+
+      <main class="card">
+        <form id="feedback-form">
+          <div class="form-group">
+            <label for="name">Student Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="feedback">Feedback</label>
+            <textarea id="feedback" name="feedback" rows="6" placeholder="Tell us about your experience..." required></textarea>
+          </div>
+
+          <button type="submit">Submit Feedback</button>
+        </form>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+      </main>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

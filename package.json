@@ -1,0 +1,22 @@
+{
+  "name": "student-feedback-website",
+  "version": "1.0.0",
+  "description": "A complete student feedback website with Node.js, Express, Docker, and Jenkins support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "feedback",
+    "express",
+    "node",
+    "docker",
+    "jenkins"
+  ],
+  "author": "OpenAI Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
