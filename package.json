@@ -18,5 +18,14 @@
   "license": "MIT",
   "dependencies": {
     "express": "^4.21.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laxmipsavadati-code/student-feedback.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/laxmipsavadati-code/student-feedback/issues"
+  },
+  "homepage": "https://github.com/laxmipsavadati-code/student-feedback#readme"
 }
