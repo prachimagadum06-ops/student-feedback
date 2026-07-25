@@ -5,7 +5,7 @@ pipeline {
     stage('Clone Repository') {
       steps {
         echo 'Cloning repository...'
-        git branch: 'main', url: 'https://github.com/your-username/student-feedback-website.git'
+        git branch: 'main', url: 'https://github.com/prachimagadum06-ops/student-feedback.git'
       }
     }
 
